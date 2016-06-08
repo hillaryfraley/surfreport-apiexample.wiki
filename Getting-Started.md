@@ -1,9 +1,9 @@
 Welcome! Let's get started with Surf Report.
 
-###1. Signing up for an Account
+###1. Sign up for an Account
 
 
-###Getting API Keys
+###2. Get API Keys
 You must sign up for an API key to use Surf Report.
 
 We use API keys to:
@@ -11,14 +11,14 @@ We use API keys to:
   * Track who makes Surf Report requests.
   * Track how often people are using Surf Report.
 
-###3. Making a Request
+###3. Make a Request
 
 
-###4. Reviewing Available Endpoints
+###4. Review Available Endpoints
 
 The root domain for making requests is `https://simple-weather.p.mashape.com/`.
 
 The available endpoint is `/surfreport/{beachId}`.
 
 
-###Calling a Specific Endpoint
+###5. Call a Specific Endpoint
