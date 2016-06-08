@@ -1,19 +1,15 @@
-#Surf Report API
-
-##Getting Started
-
-##Authorization Keys
+###Authorization Keys
 **`GET`**
 
 
-##Code Samples and Tutorials
+###Code Samples and Tutorials
 Parameter | Data Type | Required | Description
 --- | --- | :---: | ---
 days | integer | No | Default is 3. Max is 7.
 units | string| No | Either `imperial` or `metric`. Default is `imperial`. Imperial: feet, knots, Fahrenheit. Metric: centimeters, kilometers per hour, Celsius.
 time | integer | No | Format is unix (ms since 1970). Time zone is UTC.
 
-##Response and Error Codes
+###Response and Error Codes
 
 `https://simple-weather.p.mashape.com/surfreport/123?&days=2&units=metric&hour=1400553000`
 
@@ -21,7 +17,7 @@ time | integer | No | Format is unix (ms since 1970). Time zone is UTC.
 	-H 'Accept: application/json'
 
 
-##Quick Reference
+###Quick Reference
 	{
     "surfreport": [
         {
@@ -64,7 +60,7 @@ Item | Description
 `{day}/{time}/surfheight` | The wave height at the specified day and time. Returned in feet or centimeters, depending on the unit specified in the request.
 `{day}/{time}/recommendation` | General recommendation of whether to go surfing at the specified day and time. Three possible recommendations: 1. "Go surfing!", 2. "Surfing conditions OK, not great.", 3. "Not today -- try some other activity." Based on returned values of elements `wind`, `watertemp`, and `surfheight`, with each element scored according to how close it is to ideal for surfing at the  specified day and time.
 
-##Code Sample
+###Code Sample
 This code sample shows how to use the `/surfreport/{beachId}` endpoint to get surf conditions for a specific beach, including a general recommendation about whether to go surfing.
 ```html
 <!DOCTYPE html>
@@ -102,7 +98,7 @@ This code sample:
 
 
 
-##Error Codes
+###Error Codes
 Code | Description | Notes
 --- | --- | ---
 400 | Bad Request: The request could not be understood by the server due to malformed syntax. The client SHOULD NOT repeat the request without modifications. | Response will include an indication of the error.
