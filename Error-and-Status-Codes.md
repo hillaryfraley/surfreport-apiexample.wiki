@@ -14,5 +14,6 @@ Code| Message | Description
 ####Error and Status Code Format Example
 Surf Report error and status codes are delivered in JSON format.
 
-For example:
+For example:  
+
 `{"errors":[{"message":"Rate limit reached. Please try again later.","code":429}]}`
