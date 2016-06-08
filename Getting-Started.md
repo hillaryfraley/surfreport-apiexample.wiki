@@ -1,6 +1,6 @@
 Welcome! Let's get started with Surf Report.
 
-##Signing up for an Account
+###Signing up for an Account
 
 
 ###Getting API Keys
