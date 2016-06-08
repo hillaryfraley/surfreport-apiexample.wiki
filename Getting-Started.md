@@ -11,5 +11,9 @@ Welcome! Let's get started with Surf Report.
 
 ###Reviewing Available Endpoints
 
+The root domain for making requests is `https://simple-weather.p.mashape.com/`.
+
+The available endpoint is `/surfreport/{beachId}`.
+
 
 ###Calling a Specific Endpoint
