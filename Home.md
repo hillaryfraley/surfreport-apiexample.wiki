@@ -1,5 +1,5 @@
 #Surf Report
-Surf Report returns hour-by-hour surfing conditions for a specific beach. Surfing conditions include the surf height, wind speed, tide levels, and water temperature. Surf Report also returns a general recommendation for whether to go surf at the specified beach.
+Surf Report returns hour-by-hour surfing conditions for a specific beach. Surfing conditions include the surf height, wind speed, tide levels, and water temperature. Surf Report also returns a general recommendation for whether to go surfing at the specified beach.
 
 Surfers can use this information to plan when and where to surf.
 
