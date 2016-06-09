@@ -63,7 +63,7 @@ Item | Description
 --- | ---
 `beach` | The selected beach. See `http://example.com/surfreport/beaches_available` for a list of beaches.
 `{day}` | The selected day of the week for the surf conditions. Response returns a default of 3 days and a maximum of 7 days.
-`{day}/{time}` | The time for the surf conditions. If request includes `time` parameter, returns surf conditions only for the specified hour. If requests does not include `time` parameter, returns 3 days of surf conditions, listed by hour.
+`{day}/{time}` | The time for the surf conditions. If request includes `time` parameter, returns surf conditions only for the specified hour. If request does not include `time` parameter, returns 3 days of surf conditions, listed by hour.
 `{day}/{time}/tide` | The tide level at the specified day and time. Negative numbers mean the tide is going out. Positive numbers mean the tide is coming in. A 0 means the tide is neither going out nor coming in.
 `{day}/{time}/wind` | The wind speed at the specified day and time. Returned in either kilometers per hour or knots, depending on the unit specified in the request.
 `{day}/{time}/watertemp` | The temperature of the water at the specified day and time. Returned in Fahrenheit or Celsius, depending on the unit specified in the request.
