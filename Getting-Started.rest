@@ -26,4 +26,4 @@ The root domain for making requests is https://simple-weather.p.mashape.com/surf
 ==========
 The available endpoint is ``/surfreport/{beachId}``.
 
-**NOTE:** ``{beachID}`` is the ID for the specified beach. A up-to-date list of available beaches is at http://example.com/surfreport/beaches_available.
+``{beachID}`` is the ID for the specified beach. An up-to-date list of available beaches is at http://example.com/surfreport/beaches_available.
