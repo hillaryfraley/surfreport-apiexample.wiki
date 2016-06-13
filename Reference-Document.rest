@@ -37,7 +37,7 @@ Sample Request
 **NOTE:** This sample request is from http://idratherbewriting.com/docapis_doc_sample_requests/::
 
  https://simple-weather.p.mashape.com/surfreport/123?&days=2&units=metric&hour=1400553000
--H 'X-Mashape-Key: ``APIKey``'
+-H 'X-Mashape-Key: ``APIKEY``'
 
 -H 'Accept: application/json'
 
