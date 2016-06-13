@@ -25,7 +25,7 @@ Parameters
 +-----------+------------+----------+------------------------------------------------------+
 | units     | string     | No       | Either ``imperial`` or ``metric``. Default is        |
 |           |            |          | ``imperial``. Imperial: feet, knots, Fahrenheit.     |
-|           |            |          | Metric: centimeters, kilometers per hour, Celcius.   |
+|           |            |          | Metric: centimeters, kilometers per hour, Celsius.   |
 +-----------+------------+----------+------------------------------------------------------+
 | time      | integer    | No       | Format is unix (milliseconds since 1970). Time zone  |
 |           |            |          | is coordinated universal time (UTC).                 |
@@ -95,7 +95,7 @@ Sample Response
 |                                 | tide is going out. Positive numbers mean the tide is coming in. A ``0``   |
 |                                 | means the tide is neither going out nor coming in.                        |
 +---------------------------------+---------------------------------------------------------------------------+
-| ``{day}/{time}/wind``           | The wind speed at the specified day and time. Returned in either knots or |
+| ``{day}/{time}/wind``           | The wind speed at the specified day and time. Returned in knots or        |
 |                                 | kilometers per hour, depending on the unit specified in the request.      |
 +---------------------------------+---------------------------------------------------------------------------+
 | ``{day}/{time}/watertemp``      | The temperature of the water at the specified day and time. Returned in   |
