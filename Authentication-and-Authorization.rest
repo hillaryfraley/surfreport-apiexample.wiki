@@ -1,6 +1,9 @@
 ========
 Getting API Keys
 ========
+Go to http://docs.mashape.com//api-keys to learn how to get your API key.
+
+Keep your API keys a secret. Do not share your API keys on GitHub or any other public space.
 
 ========
 Authenticating Requests
@@ -10,6 +13,17 @@ You must use OAuth 2 for authentication.
 ========
 Error Messages for Invalid Authentication
 ========
++-------+----------------------+------------------------------------------------------+
+| Code  | Description          | Message Displayed                                    |
++=======+======================+======================================================+
+| 401   | Missing or invalid   | The authentication credentials are missing or        |
+|       | authentication       | invalid.                                             |
+|       | credentials          |                                                      |
++-------+----------------------+------------------------------------------------------+
+| 403   | Missing or invalid   | The authorization credentials are missing or         |
+|       | authorization        | invalid.                                             |
+|       | credentials          |                                                      |
++-------+----------------------+------------------------------------------------------+
 
 ========
 Rate Limits for API Requests
