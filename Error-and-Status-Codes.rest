@@ -1,0 +1,41 @@
+For every request, Surf Report returns one of the `HTTP error or status codes <https://en.wikipedia.org/wiki/List_of_HTTP_status_codes>`_ listed here.
+
++-------+----------------------+------------------------------------------------------+
+| Code  | Description          | Message Displayed                                    |
++=======+======================+======================================================+
+| 200   | Successful request   | Your request was successful.                         |
++-------+----------------------+------------------------------------------------------+
+| 400   | Invalid request or   | Your request is invalid or cannot be processed.      |
+|       | request cannot be    | {Error details}.                                     |
+|       | processed            |                                                      |
++-------+----------------------+------------------------------------------------------+
+| 401   | Missing or invalid   | The authentication credentials are missing or        |
+|       | authentication       | invalid.                                             |
+|       | credentials          |                                                      |
++-------+----------------------+------------------------------------------------------+
+| 403   | Missing or invalid   | The authorization credentials are missing or         |
+|       | authorization        | invalid.                                             |
+|       | credentials          |                                                      |
++-------+----------------------+------------------------------------------------------+
+| 404   | Specified beach not  | The beach ID you specified is not included in our    |
+|       | found                | current list of available beaches. The up-to-date    |
+|       |                      | list is at                                           |
+|       |                      | ``http://example.com/surfreport/beaches_available``  |
++-------+----------------------+------------------------------------------------------+
+| 429   | Rate limit reached   | You reached the rate limit. Please try again later.  |
++-------+----------------------+------------------------------------------------------+
+| 500   | Problem with server  | There is an internal problem with the server.        |
+|       |                      | Please notify the Surf Report development team.      |
++-------+----------------------+------------------------------------------------------+
+| 503   | Service unavailable  | Surf report is down for maintenance. Please try      |
+|       |                      | again later.                                         |
++-------+----------------------+------------------------------------------------------+
+
+====================
+Error and Status Code Format Example
+====================
+Surf Report error and status codes are delivered in JSON format.
+
+For example:: 
+
+ {"errors":[{"message":"You reached the rate limit. Please try again later.","code":429}]}
