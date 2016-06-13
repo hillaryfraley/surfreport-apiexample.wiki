@@ -28,14 +28,6 @@ Error Messages for Invalid Authentication
 ========
 Rate Limits for API Requests
 ========
-You can make up to 2000 authenticated requests per hour.
+You can make up to 2000 authenticated requests per hour. If you make too many requests, you'll receive error 429 ("You reached the rate limit. Please try again later.").
 
 You cannot make unauthenticated requests.
-
-========
-Potential Costs for Using API Requests
-========
-
-========
-Token Expiration
-========
