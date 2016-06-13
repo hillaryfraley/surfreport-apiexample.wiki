@@ -5,6 +5,7 @@ Getting API Keys
 ========
 Authenticating Requests
 ========
+You must use OAuth 2 for authentication. 
 
 ========
 Error Messages for Invalid Authentication
