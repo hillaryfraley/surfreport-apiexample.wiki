@@ -16,6 +16,8 @@ We use API keys to:
 * Track who makes Surf Report requests.
 * Track how often people are using Surf Report.
 
+**NOTE:** Keep your API keys a secret. Do not share your API keys on GitHub or any other public space.
+
 ==========
 3. Make a Request
 ==========
