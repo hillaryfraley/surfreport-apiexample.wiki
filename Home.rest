@@ -4,7 +4,7 @@ Surf Report Overview
 
 Surf Report is a RESTful API that returns hour-by-hour surfing conditions for a specific beach. Surfing conditions include the surf height, wind speed, tide levels, and water temperature. Surf Report also returns a general recommendation for whether to go surfing at the specified beach.
 
-A list of available beaches is at http://example.com/surfreport/beaches_available.
+An up-to-date list of available beaches is at http://example.com/surfreport/beaches_available.
 
 Surf Report uses OAuth 2 for authentication and supports responses in JSON.
 
