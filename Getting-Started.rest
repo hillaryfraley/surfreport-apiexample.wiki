@@ -3,11 +3,12 @@ Welcome! Let's get started with Surf Report.
 ==========
 1. Sign up for an Account
 ==========
+Go to https://market.mashape.com/ and click the ``Sign Up`` button to sign up for an account.
 
 ==========
 2. Get API Keys
 ==========
-You must sign up for an API key to use Surf Report.
+You need an API key to use Surf Report. Go to http://docs.mashape.com//api-keys to learn how to get your API key.
 
 We use API keys to:
 
@@ -18,13 +19,16 @@ We use API keys to:
 ==========
 3. Make a Request
 ==========
-The root domain for making requests is http://api.example.com/surfreportapi/.
+The root domain for making requests is https://simple-weather.p.mashape.com/surfreport.
+
+To make a request, put your https://simple-weather.p.mashape.com/surfreport.
+
+http://api.rottentomatoes.com/api/public/v1.0.json?apikey=[your_api_key]
 
 ==========
 4. Review Available Endpoints
 ==========
 The available endpoint is ``/surfreport/{beachId}``.
-
 
 ==========
 5. Call a Specific Endpoint
